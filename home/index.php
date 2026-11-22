@@ -451,7 +451,8 @@
                     <a href="https://www.omniglot.com/writing/greek.htm"><b>Greek</b></a> </li>
 
               <li>  <a href="https://rhapsodycolor.com/color/" title="rhapsody" target="_blank">colors</a> 
-                    <a href="https://www.aidesign.guide/design-systems" title="Design systems, component libraries, and UI toolkits from around the world."><b>Design systems</b></a> 
+                    <a href="https://irocore.com/" title="japanese colors" target="_blank">irocore</a> 
+                    <a href="https://www.aidesign.guide/design-systems" title="Design systems, component libraries, and UI toolkits from around the world."><b>systems</b></a> 
 <!--
                     <a href="URL"><b>LINK</b></a>  </li>
 -->
