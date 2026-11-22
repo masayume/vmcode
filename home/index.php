@@ -456,8 +456,9 @@
                     <a href="URL"><b>LINK</b></a>  </li>
 -->
 
-              <li>  <a href="https://animation-cel.com/glossary" title="animation glossary" target="_blank">animation</a> 
-                    <a href="https://en.wikipedia.org/wiki/Glossary_of_anime_and_manga" title="anime glossary" target="_blank"><b>anime</b></a> 
+              <li>  <a href="https://animation-cel.com/glossary" title="anime glossary 1" target="_blank">anim#1</a> 
+                    <a href="https://animations.dev/vocabulary" title="web animation glossary" target="_blank">anim#2</a> 
+                    <a href="https://en.wikipedia.org/wiki/Glossary_of_anime_and_manga" title="anime glossary 2" target="_blank"><b>anime</b></a> 
 <!--
                     <a href="URL"><b>LINK</b></a>  </li>
 -->
