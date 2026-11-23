@@ -65,10 +65,10 @@
            <a href="/HTML5/holden/index.php?art1=197&art2=197"><b>G</b ></a>
            <a href="/HTML5/holden/index.php?art1=197&art2=197&tag1=-20s&tag2=-20s"><b>G<sup>20</sup></b ></a>
            <a href="/HTML5/holden/index.php?art1=180&art2=180"><b>1<sup>bit</sup></b ></a>
-      <li> <a href="/HTML5/holden/index.php?art1=184&art2=184"><b>Art</b></a>
+      <li> <a href="/HTML5/holden/index.php?art1=214&art2=214" title="Dynamic Textures"><b>dynText</b></a>  
            <a href="/HTML5/holden/index.php?art1=133&art2=133" title="texturing"><b>textring</b></a>  
            <a href="/HTML5/holden/index.php?art1=132&art2=132"><b>textures</b></a> 
-           <a href="/HTML5/holden/index.php?art1=134&art2=134"><b>@AI</b></a>  </li>
+             </li>
       <li> <a href="/HTML5/holden/index.php?art1=203&art2=203"><b>LEGO</b></a> 
            <a href="/HTML5/holden/index.php?art1=171&art2=171"><b>M</b></a>  
            <a href="/HTML5/holden/index.php?art1=174&art2=174"><b>M<sup>2</sup></b></a> 
@@ -79,8 +79,10 @@
            <a href="/HTML5/holden/index.php?art1=202&art2=202" title="@REF-SHADERS"><b>Shaders</b></a> 
            <a href="/HTML5/holden/index.php?art1=138&art2=138"><b>Dixit</b></a> </li>
       <li> <a href="/HTML5/holden/index.php?art1=190&art2=190"><b>Sktch1Day</b></a>  
-            </li> 
-      <li> <a href="/HTML5/holden/index.php?art1=214&art2=214" title="Dynamic Textures"><b>dynText</b></a>  
+           <a href="/HTML5/holden/index.php?art1=184&art2=184"><b>Art</b></a>
+           <a href="/HTML5/holden/index.php?art1=134&art2=134"><b>@AI</b></a>
+      </li> 
+      <li> 
            <a href="/HTML5/holden/index.php?art1=185&art2=185" title="Fantasy Art Gallery"><b>Fantasy</b></a>     
            <a href="/HTML5/holden/index.php?art1=213&art2=213" title="Oblique Strategies"><b>Oblique</b></a>    </li> 
       <li> <a href="/HTML5/holden/index.php?art1=215&art2=215" title="Symbols"><b>Symbols</b></a>  

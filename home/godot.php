@@ -85,12 +85,16 @@ filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f3c5bd', end
 
     <h4>SPRITE TOOLS</h4>
     <ul>
+      <li> <a href="https://ezgif.com/gif-to-sprite"><b>Ezgif ★</b></a> </a></li>
       <li> <a href="https://spritesheetgenerator.online/"><b>SPR Generator ★</b></a> </a></li>
       <li> <a href="https://imageonline.io/sprite-sheet-animator/"><b>SPR Animator ★</b></a> </a></li>
-      </ul>  
+      <li> <a href="#" title="painterly processor software"><b>Painterly Processor ★</b></a> </a></li>
+      <li> <a href="https://meangrinch.github.io/Img2Pixel/" title="Img2Pixel"><b>img2pixel ★</b></a> </a></li>
+    </ul>  
 
-    <h4>RESOURCES</h4> <!-- also in INSPIRE, TOOLS -->
+    <h4>RESOURCES</h4>
     <ul>
+      <li> <a href="https://gamedev-cheatsheet.com/" title="gamedev cheatsheet"><b>GD cheatsheet ★★</b></a> </a></li>
       <li> <a href="https://www.spriters-resource.com/"><b>spriters resource ★</b></a> </a></li>
       <li> <a href="https://www.textures-resource.com/"><b>textures resource ★</b></a> </a></li>
       <li> <a href="https://www.masayume.it/blog/content/material-maker"><b>Material Maker ★</b></a> </a></li>

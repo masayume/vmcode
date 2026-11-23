@@ -300,6 +300,7 @@
 
             <ul>
                 <li> <a href="https://polytricity.itch.io/painterly-processor" title="bought & installed"><b>painterly-processor🔥</b></a></li> 
+                <li> <a href="https://meangrinch.github.io/Img2Pixel/" title="Img2Pixel"><b>img2pixel ★</b></a> </a></li>
                 <li> <a href="/HTML5/holden/index.php?art1=135&art2=135&tag1=REF&tag2=REF" title="masayumep workflow: 1. holden for mabius reference source + conversion REFERENCE"><b>mabiusPX.REF</b></a>
                 <li> <a href="/HTML5/holden/index.php?art1=135&art2=135&tag1=PROMPT&tag2=PROMPT" title="ai-pixelart DIR workflow: 1. holden for mabius reference source + conversion PROMPT"><b>mabiusPX.prompt</b></a>
             </ul>
