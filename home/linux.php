@@ -196,6 +196,7 @@
     <h4>SECURITY</h4>
       <ul>
            <li> <a href="https://pwn.watch/"><b>pwn.watch</b></a></li>  
+           <li> <a href="https://keepassxc.org/"><b>keepassXC</b></a></li>  
       </ul>
 
 
@@ -234,6 +235,12 @@
  
   
   <div class="_exa">
+    <h4>LINUX ONLINE</h4>
+      <ul>
+        <li><a href="https://unkernel.dev/"><b>UNKERNEL ★</b></a></li>    
+      </ul>
+
+
     <h4>FILE MANAGER</h4>
       <ul>
         <li><a href="https://www.masayume.it/blog9/web/content/yazi-tui-file-tool"><b>Yazi ★</b></a></li>    
