@@ -297,7 +297,7 @@ $artists = array(   '/inspire/@CARTOONS/ANTHONY\ HOLDEN/'
                   , '/inspire/PROJECTS/MAKE'  
                   , '/inspire/@COVERS/Series/'
                   , '/inspire/UPLIFTING'
-                  , '/inspire/GAMEDESIGN'
+                  , '/inspire/@GAMEDESIGN'
                   , '/inspire/@ANIME/'
                   , '/inspire/@SCIENCE/ELECTRONICS/'
 

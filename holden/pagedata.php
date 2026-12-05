@@ -184,6 +184,13 @@ function pagenewtemp($dir, $tag) {
       // print "<pre>"; print_r($exploded) ;
       $twitterRaw3 = "<b>deviantart:</b> <a href='https://deviantart.com/" . $exploded[1] . "' target='_blank' title='" . $file . "'> " . $exploded[1] . "</a>";
     }
+    elseif (preg_match('/^yt-/', $twitterRaw2) )  // calculate YOUTUBE link
+    {    
+      $exploded = explode('-', $twitterRaw2);
+      // print "<pre>"; print_r($exploded) ;
+      $twitterRaw3 = "<b>youtube:</b> <a href='https://www.youtube.com/watch?v=" . $exploded[1] . "' target='_blank' title='" . $file . "'> " . $exploded[1] . "</a>";
+    }
+
 
     $embed_asset = "<img src=\"$file\" style=\"width: 100%;\" title=\"$file\">";
 
@@ -313,6 +320,7 @@ function findtags($tw) {
   $tw = preg_replace('/^st\-(\w+)\-/', '', $tw);                    // clears shadertoy prefix
   $tw = preg_replace('/^sl\-(\w+)\-/', '', $tw);                    // clears sleditor prefix
   $tw = preg_replace('/^tw\-(\w+)\-/', '', $tw);                    // clears twitter prefix
+  $tw = preg_replace('/^yt\-(\w+)\-/', '', $tw);                    // clears youtube prefix
   $matches = explode('-', $tw);
   $title = "";
 
