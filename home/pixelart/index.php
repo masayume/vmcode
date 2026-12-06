@@ -323,24 +323,22 @@
         <li> <a href="https://www.masayume.it/1bit-pattern-gen/"><b>masayume</b></a> 
              <a href="/HTML5/holden/index.php?art1=180&art2=180"><b>gallery</b></a> </li>
         <li> <a href="https://github.com/masayume/1bit-pattern-gen"><b>github</b></a> 
+             <a href="/HTML5/holden/index.php?art1=112&art2=112"><b>holden 1bit ■</b></a> </li>
 
       </ul>
 
-      <h4>1BIT</h4> 
+      <h4>SOFTWARE</h4> 
       <ul> 
-        <li> <a href="/HTML5/holden/index.php?art1=112&art2=112"><b>holden ■</b></a> 
+        <li> <a href="https://www.masayume.it/blog/content/pixi-editor" title="installed"><b>pixi editor ■</b></a> 
+        <li> <a href="https://www.masayume.it/blog/content/pixelorama" title="installed"><b>pixelorama ■</b></a> 
+        <li> <a href="https://www.masayume.it/blog/content/arcbrush" title="installed"><b>arcbrush ■</b></a> 
+        <li> <a href="/HTML5/holden/index.php?art1=112&art2=112" title="installed"><b>painterly proc ■</b></a> 
+        <li> <a href="/HTML5/holden/index.php?art1=217&art2=217&tag1=PIXELART&tag2=PIXELART" title="installed"><b>pixelart Tools</b></a> 
+
+
 
       </ul>
 
-      <h4>REFS</h4>
-      <ul>
-        <li><a href="https://twitter.com/search?q=%E3%83%89%E3%83%83%E3%83%88%E7%B5%B5%20min_faves%3A1500&src=typed_query"><b>twitter AdvQ ★</b></a></li>
-        <li><a href="https://www.deviantart.com/isohei/art/Chibi-character-14-poses-724368819"><b>deviantart</b></a>, 
-          <a href="https://www.deviantart.com/z-studios/art/Thunderbird-819283871"><b>#1</b></a>, 
-        </li>
-        <li><a href="https://gelbooru.com/index.php?page=post&s=view&id=3463389"><b>gelbooru</b></a>
-            <a href="https://www.pinterest.co.uk/pin/358880664065806936/"><b>pinterest</b></a></li>
-      </ul>
 
 
 
@@ -439,6 +437,16 @@
         </ul>
         </p>
       </details>
+
+    <h4>REFS</h4>
+      <ul>
+        <li><a href="https://twitter.com/search?q=%E3%83%89%E3%83%83%E3%83%88%E7%B5%B5%20min_faves%3A1500&src=typed_query"><b>twitter AdvQ ★</b></a></li>
+        <li><a href="https://www.deviantart.com/isohei/art/Chibi-character-14-poses-724368819"><b>deviantart</b></a>, 
+          <a href="https://www.deviantart.com/z-studios/art/Thunderbird-819283871"><b>#1</b></a>, 
+        </li>
+        <li><a href="https://gelbooru.com/index.php?page=post&s=view&id=3463389"><b>gelbooru</b></a>
+            <a href="https://www.pinterest.co.uk/pin/358880664065806936/"><b>pinterest</b></a></li>
+      </ul>
 
     <h4>2pixelSOURCES</h4>  <!-- ALSO PART in inspire STYLE SOURCES -->
       <ul>         
