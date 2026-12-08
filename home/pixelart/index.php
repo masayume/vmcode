@@ -46,12 +46,6 @@
              <a href="https://www.masayume.it/blog/content/pixel-art-tutorials-resources" target="_blank"><b>myTuts</b></a> </li>
  
       </ul>
-    <h4>WORKFLOWS</h4>
-      <ul>
-        <li> <a href="/html5/isotope/isotope-WF-PX/" target="_blank"><b>ISOTOPE Pixelart ★</b></a> </li>
-        <li> <a href="/html5/isotope/isotope-WF/" target="_blank"><b>ISO-WF</b> ★</a> 
-             <a href="/HTML5/inspire/workflows/workflows.infogen.htm" target="_blank">WF page</a> </li>
-      </ul>
 
     <h4>PIXEL RESRCs</h4>
       <ul>
@@ -283,37 +277,35 @@
 
   <div class="_exa">
 
-    <h4>CONVERTwf🔥</h4>
+    <h4>CONVERT🔥🔥</h4>
       <ul>
-        <li><a href="/html5/isotope/isotope-WF-PX/" title="0. Isotope Pixelart Workflows"><b>0. ISO PX WF</b></a> </li>
-        <li><a href="/HTML5/holden/index.php?art1=59&art2=59&tag1=PROMPT&tag2=PROMPT" title="masayumep workflow: 1. holden for mabius reference source + conversion PROMPT"><b>1. mabiusPX source</b></a>
-        <li><a href="https://gemini.google.com/app/d5012e97e7ecce06" title="2. pixelart converter"><b>2. Gemini</b></a>
-            <a href="https://aistudio.google.com/" title="pixelart converter"><b> / AiStudio</b></a> </li>
-        <li><a href="https://seleb.github.io/ordered-dither-maker/" title="3. Ditherer"><b>3. DitherMaker</b></a> </li>
-        <li><a href="/html5/pixelizer01.htm" title="3. Ditherer"><b>3b. 1bit pixelizer</b></a> </li>
+        <li> <a href="https://polytricity.itch.io/painterly-processor" title="bought & installed"><b>painterly-processor🔥</b></a></li> 
+        <li> <a href="https://meangrinch.github.io/Img2Pixel/" title="Img2Pixel"><b>img2pixel ★</b></a> </a></li>
+        <li> <a href="/HTML5/holden/index.php?art1=135&art2=135&tag1=REF&tag2=REF" title="masayumep workflow: 1. holden for mabius reference source + conversion REFERENCE"><b>mabiusPX.REF</b></a>
+        <li> <a href="/HTML5/holden/index.php?art1=135&art2=135&tag1=PROMPT&tag2=PROMPT" title="ai-pixelart DIR workflow: 1. holden for mabius reference source + conversion PROMPT"><b>mabiusPX.prompt</b></a>
+
+        <li>
+          <details>
+            <summary><b>CONVERT workflow🔥</b></summary>
+              <p>
+                <ul>
+                    <li><a href="/html5/isotope/isotope-WF-PX/" title="0. Isotope Pixelart Workflows"><b>0. ISO PX WF</b></a> </li>
+                    <li><a href="/HTML5/holden/index.php?art1=59&art2=59&tag1=PROMPT&tag2=PROMPT" title="masayumep workflow: 1. holden for mabius reference source + conversion PROMPT"><b>1. mabiusPX source</b></a>
+                    <li><a href="https://gemini.google.com/app/d5012e97e7ecce06" title="2. pixelart converter"><b>2. Gemini</b></a>
+                        <a href="https://aistudio.google.com/" title="pixelart converter"><b> / AiStudio</b></a> </li>
+                    <li><a href="https://seleb.github.io/ordered-dither-maker/" title="3. Ditherer"><b>3. DitherMaker</b></a> </li>
+                    <li><a href="/html5/pixelizer01.htm" title="3. Ditherer"><b>3b. 1bit pixelizer</b></a> </li>
+                </ul>
+              </p>
+          </details></li>
       </ul>
 
-    
-      <details>
-        <summary><h4>CONVERT🔥</h4></summary>
-          <p>
-
-            <ul>
-                <li> <a href="https://polytricity.itch.io/painterly-processor" title="bought & installed"><b>painterly-processor🔥</b></a></li> 
-                <li> <a href="https://meangrinch.github.io/Img2Pixel/" title="Img2Pixel"><b>img2pixel ★</b></a> </a></li>
-                <li> <a href="/HTML5/holden/index.php?art1=135&art2=135&tag1=REF&tag2=REF" title="masayumep workflow: 1. holden for mabius reference source + conversion REFERENCE"><b>mabiusPX.REF</b></a>
-                <li> <a href="/HTML5/holden/index.php?art1=135&art2=135&tag1=PROMPT&tag2=PROMPT" title="ai-pixelart DIR workflow: 1. holden for mabius reference source + conversion PROMPT"><b>mabiusPX.prompt</b></a>
-            </ul>
-          </p>
-      </details>
-
-
-    <h4>ASEPRITE</h4>
-      <ul>
-        <li> <a href="https://www.masayume.it/blog/content/sprite-editing-con-aseprite"><b>aseprite★</b></a> 
-             <a href="/HTML5/holden/index.php?art1=216&art2=216"><b>TUTs★</b></a></li> 
-        <li> <a href="/mersenne/mersenne.php?seed=100&page=5&results=1&atype=uchidapixel"><b>Uchida★</b></a></li> 
-      </ul>
+      <h4>WORKFLOWS</h4>
+        <ul>
+            <li> <a href="/html5/isotope/isotope-WF-PX/" target="_blank"><b>ISOTOPE Pixelart 🔥</b></a> </li>
+            <li> <a href="/html5/isotope/isotope-WF/" target="_blank"><b>ISO-WF</b> ★</a> 
+                 <a href="/HTML5/inspire/workflows/workflows.infogen.htm" target="_blank">WF page</a> </li>
+        </ul>
 
       <h4>1BITARTBOT■</h4> 
       <ul> 
@@ -324,7 +316,6 @@
              <a href="/HTML5/holden/index.php?art1=180&art2=180"><b>gallery</b></a> </li>
         <li> <a href="https://github.com/masayume/1bit-pattern-gen"><b>github</b></a> 
              <a href="/HTML5/holden/index.php?art1=112&art2=112"><b>holden 1bit ■</b></a> </li>
-
       </ul>
 
       <h4>SOFTWARE</h4> 
@@ -334,8 +325,9 @@
         <li> <a href="https://www.masayume.it/blog/content/arcbrush" title="installed"><b>arcbrush ■</b></a> 
         <li> <a href="/HTML5/holden/index.php?art1=112&art2=112" title="installed"><b>painterly proc ■</b></a> 
         <li> <a href="/HTML5/holden/index.php?art1=217&art2=217&tag1=PIXELART&tag2=PIXELART" title="installed"><b>pixelart Tools</b></a> 
-
-
+        <li> <a href="https://www.masayume.it/blog/content/sprite-editing-con-aseprite"><b>aseprite★</b></a> 
+             <a href="/HTML5/holden/index.php?art1=216&art2=216"><b>TUTs★</b></a></li> 
+        <li> <a href="/mersenne/mersenne.php?seed=100&page=5&results=1&atype=uchidapixel"><b>Uchida★</b></a></li> 
 
       </ul>
 
