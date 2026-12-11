@@ -36,7 +36,7 @@ filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f3c5bd', end
       <!-- php_image_show -->
       <?php
         $ai_dirs    = array('inspire/@COVERS/BookCovers/Godot/', 'inspire/@COVERS/BookCovers/Wireframe-magazine/', 
-                            'inspire/PROJECTS/algorithm-reference/', 'inspire/@2pin/2pin_CBG/', 
+                            'inspire/PROJECTS/algorithm-reference/', 'inspire/@2pin/2pin_CBG/', 'inspire/PROJECTS/godot-projects/',
                             'inspire/@COVERS/BookCovers/Edge-magazine/', 'inspire/PROJECTS/gdscript-cheatsheets/');
         $directory  = $ai_dirs[array_rand($ai_dirs, 1)];
         // echo "directory: $directory";
