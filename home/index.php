@@ -84,7 +84,8 @@
       </li> 
       <li> 
            <a href="/HTML5/holden/index.php?art1=185&art2=185" title="Fantasy Art Gallery"><b>Fantasy</b></a>     
-           <a href="/HTML5/holden/index.php?art1=213&art2=213" title="Oblique Strategies"><b>Oblique</b></a>    </li> 
+           <a href="/HTML5/holden/index.php?art1=213&art2=213" title="Oblique Strategies"><b>Oblique</b></a>
+           <a href="/HTML5/holden/index.php?art1=249&art2=249" title="CSS codepen WEB JS etc."><b>CSS++</b></a>    </li> 
       <li> <a href="/HTML5/holden/index.php?art1=215&art2=215" title="Symbols"><b>Symbols</b></a>  
            <a href="/HTML5/holden/index.php?art1=218&art2=218" title="Symbols"><b>Story</b></a>  
            <a href="/HTML5/holden/index.php?art1=230&art2=230" title="Humor"><b>HUMOR</b></a>  </li>
@@ -101,24 +102,6 @@
       <li>
         <a href="/HTML5/holden/index.php?art1=238&art2=238" title="Anime"><b>Anime</b></a> 
       </li>
-
-        <details>
-        <summary><strong><h4><b>♀️⬇️</b></h4></strong></summary> 
-            <p>
-              <ul>
-                <li>  <a href="/HTML5/holden/index.php?art1=185&art2=185"><b>Fantasy + sources</b></a>  </li>
-                <li>  <a href="/HTML5/holden/index.php?art1=99&art2=99"><b>Chun Li</b></a>  </li>
-                <li>  <a href="/HTML5/holden/index.php?art1=110&art2=110"><b>Asuka</b></a>  </li>
-                <li>  <a href="/HTML5/holden/index.php?art1=113&art2=113"><b>Lamu</b></a>  </li>
-                <li>  <a href="/HTML5/holden/index.php?art1=114&art2=114"><b>MIKU</b></a>  </li>
-                <li>  <a href="/HTML5/holden/index.php?art1=115&art2=115"><b>Misato</b></a>  </li>
-                <li>  <a href="/HTML5/holden/index.php?art1=116&art2=116"><b>Mona</b></a>  </li>
-                <li>  <a href="/HTML5/holden/index.php?art1=117&art2=117"><b>Morrigan</b></a>  </li>
-                <li>  <a href="/HTML5/holden/index.php?art1=118&art2=118"><b>Quorra</b></a>  </li>
-                <li>  <a href="/HTML5/holden/index.php?art1=119&art2=119"><b>Motoko</b></a>  </li>
-              </ul>
-            </p>
-        </details>
     </ul>
 
   </div>
@@ -314,6 +297,25 @@
             </ul>
           </p>
     </details>
+
+      <details>
+        <summary><strong><h4><b>♀️⬇️</b></h4></strong></summary> 
+          <p>
+            <ul>
+              <li>  <a href="/HTML5/holden/index.php?art1=185&art2=185"><b>Fantasy + sources</b></a>  </li>
+              <li>  <a href="/HTML5/holden/index.php?art1=99&art2=99"><b>Chun Li</b></a>  </li>
+              <li>  <a href="/HTML5/holden/index.php?art1=110&art2=110"><b>Asuka</b></a>  </li>
+              <li>  <a href="/HTML5/holden/index.php?art1=113&art2=113"><b>Lamu</b></a>  </li>
+              <li>  <a href="/HTML5/holden/index.php?art1=114&art2=114"><b>MIKU</b></a>  </li>
+              <li>  <a href="/HTML5/holden/index.php?art1=115&art2=115"><b>Misato</b></a>  </li>
+              <li>  <a href="/HTML5/holden/index.php?art1=116&art2=116"><b>Mona</b></a>  </li>
+              <li>  <a href="/HTML5/holden/index.php?art1=117&art2=117"><b>Morrigan</b></a>  </li>
+              <li>  <a href="/HTML5/holden/index.php?art1=118&art2=118"><b>Quorra</b></a>  </li>
+              <li>  <a href="/HTML5/holden/index.php?art1=119&art2=119"><b>Motoko</b></a>  </li>
+            </ul>
+          </p>
+      </details>
+
 
     <h4>REMEMBER!</h4>
       <ul>
