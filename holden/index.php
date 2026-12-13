@@ -310,7 +310,7 @@ $artists = array(   '/inspire/@CARTOONS/ANTHONY\ HOLDEN/'
                   , '/inspire/@SCIENCE/LANGUAGE/'
                   , '/inspire/@SCIENCE/CHEMISTRY/'
                   , '/inspire/@SCIENCE/INFOTECH/'
-                  , '/inspire/@pixelart/ref-TEXT'  
+                  , '/inspire/CSS/'  
 
                   , '/inspire/@pixelart/ref-TEXT'             // 250
                   , '/inspire/@pixelart/ref-TEXT'
