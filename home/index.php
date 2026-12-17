@@ -306,6 +306,7 @@
               <li>  <a href="/HTML5/holden/index.php?art1=185&art2=185"><b>Fantasy + sources</b></a>  </li>
               <li>  <a href="/HTML5/holden/index.php?art1=99&art2=99"><b>Chun Li</b></a>  </li>
               <li>  <a href="/HTML5/holden/index.php?art1=110&art2=110"><b>Asuka</b></a>  </li>
+              <li>  <a href="/HTML5/holden/index.php?art1=111&art2=111"><b>Bayonetta</b></a>  </li>
               <li>  <a href="/HTML5/holden/index.php?art1=113&art2=113"><b>Lamu</b></a>  </li>
               <li>  <a href="/HTML5/holden/index.php?art1=114&art2=114"><b>MIKU</b></a>  </li>
               <li>  <a href="/HTML5/holden/index.php?art1=115&art2=115"><b>Misato</b></a>  </li>
