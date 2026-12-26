@@ -68,7 +68,7 @@ $artists = array(   '/inspire/@CARTOONS/ANTHONY\ HOLDEN/'
                   , '/inspire/@CARTOONS/Elvgren'
                   , '/inspire/@CARTOONS/birault'
                   , '/inspire/@WORKFLOWS'
-                  , '/inspire/VOID'      // VOID
+                  , '/inspire/@CARTOONS/Quino'      // 28
                   , '/inspire/@CARTOONS/faboarts'     
 // 30
                   , '/inspire/@CARTOONS/fran'
@@ -87,7 +87,7 @@ $artists = array(   '/inspire/@CARTOONS/ANTHONY\ HOLDEN/'
                   , '/inspire/@CARTOONS/JAIME'
                   , '/inspire/@CARTOONS/karioks'
                   , '/inspire/@CARTOONS/Karla'
-                  , '/inspire/@CARTOONS/keane'
+                  , '/inspire/@CARTOONS/watterson'
                   , '/inspire/@CARTOONS/IMAGINISM'
                   , '/inspire/@CARTOONS/incidental'
                   , '/inspire/@CARTOONS/inkspinster'
@@ -159,7 +159,7 @@ $artists = array(   '/inspire/@CARTOONS/ANTHONY\ HOLDEN/'
                   , '/inspire/@pixelart/'// 109
 // 110
                   , '/inspire/@characters/Asuka'
-                  , '/inspire/@CARTOONS/bayonetta'    // 111
+                  , '/inspire/@CARTOONS/bayonetta'            // 111
                   , '/inspire/@pixelart/1bit'
                   , '/inspire/@characters/Lamu'
                   , '/inspire/@characters/MIKU'
@@ -167,25 +167,25 @@ $artists = array(   '/inspire/@CARTOONS/ANTHONY\ HOLDEN/'
                   , '/inspire/@characters/Mona' 
                   , '/inspire/@characters/morrigan'   
                   , '/inspire/@characters/quorra'
-                  , '/inspire/@characters/motoko'    // 119
+                  , '/inspire/@characters/motoko'             // 119
 // 120
                   , '/inspire/@characters/'         
                   , '/inspire/@pixelart/backgrounds/landsref' // 121  
                   , '/inspire/@pixelart/backgrounds/others'   // 122  
-                  , '/inspire/@REF-poses'        // 123  
-                  , '/inspire/@ALT_POSES'        // 124  
-                  , '/inspire/@backs'            // 125
+                  , '/inspire/@REF-poses'                     // 123  
+                  , '/inspire/@ALT_POSES'                     // 124  
+                  , '/inspire/@backs'                         // 125
                   , '/inspire/@pixelart/ref-TEXT/titles'      // 126  
                   , '/inspire/@pixelart/RETRO/snap'           // 127
                   , '/inspire/@CARTOONS/ALAN DAVIS'           // 128
-                  , '/inspire/VOID'              // 129
+                  , '/inspire/VOID'                           // 129
 // 130
                   , '/inspire/@drawthink/'         
                   , '/inspire/@drawthink/@drawwrite'          // 131  
-                  , '/inspire/@TEXTURES'         // 132  
+                  , '/inspire/@TEXTURES'                       // 132  
                   , '/inspire/@drawthink/texturing'           // 133  
-                  , '/inspire/@AI'               // 134
-                  , '/inspire/@AI/ai-pixelart/'  // 135  
+                  , '/inspire/@AI'                            // 134
+                  , '/inspire/@AI/ai-pixelart/'               // 135  
                   , '/inspire/@pixelart/src-MIXED'            // 136
                   , '/inspire/@ART/Magritte/'
                   , '/inspire/@CARTOONS/myDixit'
@@ -312,7 +312,7 @@ $artists = array(   '/inspire/@CARTOONS/ANTHONY\ HOLDEN/'
                   , '/inspire/@SCIENCE/INFOTECH/'
                   , '/inspire/CSS/'  
 
-                  , '/inspire/@pixelart/ref-TEXT'             // 250
+                  , '/inspire/@CARTOONS/Jim Benton'           // 250
                   , '/inspire/@pixelart/ref-TEXT'
                   , '/inspire/@pixelart/ref-TEXT'
                   , '/inspire/@pixelart/ref-TEXT'
