@@ -68,11 +68,6 @@
         <li> <a href="LINK_URL" target="_blank"><b>TITLE</b></a> </li>
       </ul>
 
-    <h4>WEB TOOLS</h4>
-      <ul>
-        <li> <a href="LINK_URL" target="_blank"><b>TITLE</b></a> </li>
-      </ul>
-
 
   </div>
 
@@ -81,9 +76,10 @@
 
   <div class="_exa">
 
-    <h4>WEB TOOLS 2</h4> <!-- ALSO IN index.php -->
+    <h4>PLAY ONLINE</h4>
       <ul>
-        <li> <a href="LINK_URL" target="_blank"><b>TITLE</b></a> </li>
+        <li> <a href="https://www.moxgate.com/solo?format=standard" target="_blank"><b>Moxgate (chrome)</b></a> </li>
+        <li> <a href="https://moxfield.com/" target="_blank"><b>Moxfield</b></a> </li>
       </ul>
 
       <h4>WEB LAYOUT</h4> 
