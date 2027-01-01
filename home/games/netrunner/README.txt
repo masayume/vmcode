@@ -1,0 +1,1 @@
+https://www.masayume.it/blog9/web/content/null-signal-games-netrunner

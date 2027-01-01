@@ -46,6 +46,7 @@
     <h4>GAME PAGES</h4>
       <ul>
         <li> <a href="/games/magic/" target="_blank"><b>Magic the Gathering</b></a> </li>
+        <li> <a href="/games/netrunner/" target="_blank"><b>Android: Netrunner</b></a> </li>
       </ul>
 
     <h4>HELP</h4>
